@@ -1,0 +1,17 @@
+# Node Backend
+/backend/node_modules
+/backend/.env
+
+#Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Evitar subir el frontend build (si llego a generarlo)
+frontend/dist
